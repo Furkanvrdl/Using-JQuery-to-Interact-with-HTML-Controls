@@ -1,0 +1,54 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+    color: #333;
+  }
+  
+  h1, h2 {
+    color: #004080;
+  }
+  
+  input, select, button {
+    margin: 5px 0;
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  #errorMsg {
+    color: red;
+    margin-top: 10px;
+  }
+  
+  #greeting {
+    margin-top: 10px;
+    font-weight: bold;
+    color: green;
+  }
+  
+  .ticketFields {
+    margin-top: 10px;
+    padding: 8px;
+    background: #e8f0fe;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  #ticketList {
+    margin-top: 10px;
+    padding-left: 20px;
+  }
+  

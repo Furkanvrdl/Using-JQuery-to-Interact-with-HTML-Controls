@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IT Support Ticket System</title>
+  <link rel="stylesheet" href="main.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <h1>IT Support Ticket</h1>
+
+  <!-- Login Section -->
+  <div>
+    <input type="text" id="username" placeholder="Enter username">
+    <input type="password" id="password" placeholder="Enter password">
+    <button id="loginBtn">Login</button>
+    <div id="greeting" style="display:none;"></div>
+    <div id="errorMsg" style="display:none;"></div>
+  </div>
+
+  <hr>
+
+  <!-- Ticket Section -->
+  <h2>Create Support Ticket</h2>
+  <label for="ticketType">Select Ticket Type:</label>
+  <select id="ticketType">
+    <option value="">Select ticket type</option>
+    <option value="computer">Computer</option>
+    <option value="software">Software</option>
+    <option value="network">Network</option>
+  </select>
+
+  <!-- Conditional Fields -->
+  <div id="computerFields" class="ticketFields" style="display:none;">
+    <input type="text" placeholder="Computer Model">
+  </div>
+
+  <div id="softwareFields" class="ticketFields" style="display:none;">
+    <input type="text" placeholder="Software Name">
+  </div>
+
+  <div id="networkFields" class="ticketFields" style="display:none;">
+    <input type="text" placeholder="Network Issue">
+  </div>
+
+  <hr>
+
+  <!-- Extra Example -->
+  <div>
+    Open Tickets: <span id="ticketCount">0</span>
+  </div>
+  <button id="addTicketBtn">Add Ticket</button>
+  <ul id="ticketList"></ul>
+</body>
+</html>
